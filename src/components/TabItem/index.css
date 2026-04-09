@@ -19,8 +19,23 @@
   cursor: pointer;
 }
 
+@media screen and (min-width: 768px) {
+  .tab-button {
+    font-size: 16px;
+    padding-left: 26px;
+    padding-right: 26px;
+    padding-bottom: 8px;
+  }
+}
+
 .active {
   color: #2563eb;
   border-bottom: 2px solid #2563eb;
   padding-bottom: 8px;
+}
+
+@media screen and (min-width: 768px) {
+  .active {
+    padding-bottom: 12px;
+  }
 }

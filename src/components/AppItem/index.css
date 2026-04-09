@@ -13,13 +13,36 @@
   max-width: 128px;
 }
 
+@media screen and (min-width: 768px) {
+  .app-item {
+    max-width: 198px;
+    padding-top: 24px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+  }
+}
+
 .app-image {
   width: 70px;
   height: 70px;
+}
+
+@media screen and (min-width: 768px) {
+  .app-image {
+    width: 107px;
+    height: 107px;
+  }
 }
 
 .app-name {
   color: #1e293b;
   font-family: 'Bree Serif';
   font-size: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .app-name {
+    font-size: 24px;
+  }
 }
